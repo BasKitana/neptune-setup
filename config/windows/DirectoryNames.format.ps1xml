@@ -1,0 +1,18 @@
+<Configuration>
+  <ViewDefinitions>
+    <View>
+      <Name>NeptuneDirectoryNames</Name>
+      <ViewSelectedBy>
+        <TypeName>System.IO.DirectoryInfo</TypeName>
+        <TypeName>System.IO.FileInfo</TypeName>
+      </ViewSelectedBy>
+      <TableControl>
+        <TableHeaders><TableColumnHeader><Label>Name</Label></TableColumnHeader></TableHeaders>
+        <TableRowEntries><TableRowEntry>
+          <Wrap/>
+          <TableColumnItems><TableColumnItem><PropertyName>Name</PropertyName></TableColumnItem></TableColumnItems>
+        </TableRowEntry></TableRowEntries>
+      </TableControl>
+    </View>
+  </ViewDefinitions>
+</Configuration>

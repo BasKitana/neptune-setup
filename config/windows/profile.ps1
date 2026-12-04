@@ -8,6 +8,10 @@ if (-not $env:NEPTUNE_PROJECTS) { $env:NEPTUNE_PROJECTS = Join-Path ([Environmen
 $env:OLLAMA_NO_CLOUD = '1'
 $env:OLLAMA_HOST = '127.0.0.1:11434'
 $env:HERDR_CONFIG_PATH = Join-Path $HOME '.config/herdr/config.toml'
+if ($env:NEPTUNE_ACTIVE -eq '1' -or $env:HERDR_ENV -eq '1') {
+    Update-FormatData -PrependPath (Join-Path $PSScriptRoot 'DirectoryNames.format.ps1xml')
+}
+
 function proj { Set-Location -LiteralPath $env:NEPTUNE_PROJECTS }
 function neptune {
     if ($args.Count -eq 1 -and $args[0] -in @('--version','-V')) { Write-Output 'NEPTUNE v2'; return }

@@ -2,6 +2,8 @@
 
 Use the existing Windows WezTerm + PowerShell + Herdr installation. Preserve actual paths, runtime binaries, helper matching, profiles, project directories, native integrations, sign-ins, and trust. Merge config instead of overwriting unrelated settings. This repository's templates are not an automatic installer.
 
+On Windows, copy `config/windows/DirectoryNames.format.ps1xml` beside the merged Neptune profile. Its directory listing view wraps full names in narrow panes.
+
 ## Mouse input
 
 If the Neptune sidebar ignores clicks, set `mouse_capture = true` under `[ui]` in your active Herdr config. On Windows, the Neptune profile uses `~/.config/herdr/config.toml`. Choose **Reload config** in Herdr's global menu to apply the change to the open client. In WezTerm, hold Shift while dragging to select text with the terminal.
